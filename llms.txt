@@ -24,6 +24,9 @@
 - [Drain unblocker Wolverhampton for home drainage](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/drain-unblocker-wolverhampton/): Looking for a drain unblocker Wolverhampton residents can call? Get the cause checked and a clear plan for your home. Call West Midlands Drainage today.
 - [Blocked drains near me Wolverhampton, local help](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/blocked-drains-near-me-wolverhampton/): Need help with blocked drains near me Wolverhampton? Find out what may be stopping flow and arrange local drainage support. Call West Midlands Drainage today.
 
+## Newsroom
+- [Wolverhampton Drainage Guide Covers Options for Blocked Drains](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/news/2026-12-10-wolverhampton-drainage-guide-covers-options-for/): West Midlands Drainage has published a blocked drains guide for Wolverhampton in an article, YouTube video, podcast and SoundCloud audio. (2026-12-10)
+
 ## Pages
 - [Blocked Drains in Wolverhampton](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/): From urgent blockages to planned drain repairs, we help homes and businesses across Wolverhampton get their drainage working again. Call +447453419988.
 - [About West Midlands Drainage](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/about/): About West Midlands Drainage, Wolverhampton.
@@ -31,3 +34,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/news/rss.xml)

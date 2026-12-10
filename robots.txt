@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/sitemap.xml
+Sitemap: https://local-business-guides.github.io/west-midlands-drainage-wolverhampton/news-sitemap.xml
